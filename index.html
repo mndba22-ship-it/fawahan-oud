@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>فواحان عود | Fawahan Oud</title>
+  <style>
+    :root {
+      --bg: #0f0d0c;
+      --card: #1b1715;
+      --text: #f5efe6;
+      --muted: #c8b9a6;
+      --accent: #d4a359;
+      --border: rgba(212, 163, 89, 0.25);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: radial-gradient(circle at top, #241d18, var(--bg) 65%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      line-height: 1.7;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 680px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.85rem;
+      color: var(--accent);
+      border: 1px solid var(--border);
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 12px;
+      letter-spacing: 0.3px;
+    }
+
+    p {
+      color: var(--muted);
+      margin-bottom: 24px;
+      font-size: 1.05rem;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #16120e;
+    }
+
+    .btn-secondary {
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.95;
+    }
+
+    footer {
+      margin-top: 28px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">قريباً</span>
+    <h1>فواحان عود — Fawahan Oud</h1>
+    <p>
+      مرحباً بكم في الصفحة التعريفية لمشروع فواحان عود. يتم الآن تجهيز المحتوى والمنتجات تمهيداً للإطلاق الرسمي.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#contact">تواصل معنا</a>
+      <a class="btn btn-secondary" href="https://github.com/mndba22-ship-it/fawahan-oud" target="_blank" rel="noopener noreferrer">
+        صفحة المستودع
+      </a>
+    </div>
+    <footer id="contact">
+      © <span id="year"></span> Fawahan Oud. جميع الحقوق محفوظة.
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
